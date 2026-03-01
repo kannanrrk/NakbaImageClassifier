@@ -1,0 +1,2 @@
+# NakbaImageClassifier
+Nakba Image Classification
